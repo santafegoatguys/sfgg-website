@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Targeted Grazing Field Guide — Starting a Goat &amp; Sheep Grazing Business</title>
+<meta name="description" content="A practical field guide and interactive toolkit for starting, pricing, and running a targeted grazing business. Based on operating lessons from Santa Fe Goat Guys.">
+<style>
+:root{
+  --ink:#2b2a26; --ink-soft:#54524b; --paper:#faf8f2; --card:#ffffff;
+  --sage:#5c7355; --sage-dark:#41533c; --sage-tint:#eef1ea;
+  --clay:#a95f34; --sand:#eae3d3; --line:#ddd5c4;
+  --green:#4c7a4c; --green-bg:#e9f1e7;
+  --yellow:#9a721f; --yellow-bg:#f7efdb;
+  --red:#a83a2a; --red-bg:#f6e6e2;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:76px}
+body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; font-size:16.5px}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif; line-height:1.25; color:var(--sage-dark)}
+h1{font-size:1.9rem; margin:.2em 0 .3em}
+h2{font-size:1.5rem; margin:2.2em 0 .5em; padding-top:.4em; border-top:3px solid var(--sand)}
+h3{font-size:1.15rem; margin:1.6em 0 .4em; color:var(--ink)}
+p{margin:.7em 0}
+a{color:var(--sage-dark)}
+ul{padding-left:1.3em; margin:.5em 0}
+li{margin:.35em 0}
+strong{color:var(--ink)}
+
+/* Header */
+header.top{position:sticky; top:0; z-index:50; background:var(--sage-dark); color:#f4f1e8; padding:10px 18px; display:flex; align-items:center; gap:12px; box-shadow:0 2px 8px rgba(0,0,0,.18)}
+header.top .goat{font-size:1.5rem}
+header.top .titles{flex:1; min-width:0}
+header.top .t1{font-family:Georgia,serif; font-size:1.05rem; font-weight:bold; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+header.top .t2{font-size:.75rem; opacity:.85}
+header.top a{color:#f4f1e8; text-decoration:none}
+#menuBtn{background:none; border:1px solid rgba(255,255,255,.4); color:#f4f1e8; border-radius:8px; padding:6px 12px; font-size:.9rem; cursor:pointer; display:none}
+
+/* Layout */
+.wrap{display:flex; max-width:1240px; margin:0 auto}
+nav.side{width:270px; flex:0 0 270px; padding:22px 8px 60px 18px; position:sticky; top:56px; align-self:flex-start; max-height:calc(100vh - 56px); overflow-y:auto; font-size:.9rem}
+nav.side .navgroup{font-size:.72rem; text-transform:uppercase; letter-spacing:.09em; color:var(--ink-soft); margin:18px 0 6px; font-weight:700}
+nav.side a{display:block; padding:5px 10px; border-radius:7px; color:var(--ink-soft); text-decoration:none; line-height:1.35}
+nav.side a:hover{background:var(--sand)}
+nav.side a.tool{color:var(--sage-dark); font-weight:600}
+main{flex:1; min-width:0; padding:28px 34px 90px; max-width:820px}
+
+/* Components */
+.kicker{font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--clay); font-weight:700}
+.lede{font-size:1.1rem; color:var(--ink-soft)}
+.callout{background:var(--sage-tint); border-left:4px solid var(--sage); border-radius:0 var(--radius) var(--radius) 0; padding:14px 18px; margin:1.3em 0}
+.callout .ct{font-weight:700; color:var(--sage-dark); display:block; margin-bottom:.2em}
+.warn{background:var(--red-bg); border-left-color:var(--red)}
+.warn .ct{color:var(--red)}
+.note{background:var(--yellow-bg); border-left-color:var(--yellow)}
+.note .ct{color:var(--yellow)}
+.disclaimer{font-size:.85rem; color:var(--ink-soft); background:var(--sand); border-radius:var(--radius); padding:12px 16px}
+
+table{border-collapse:collapse; width:100%; margin:1em 0; font-size:.92rem}
+th,td{border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top}
+th{background:var(--sage-tint); color:var(--sage-dark); font-family:Georgia,serif}
+tr:nth-child(even) td{background:#f5f1e8}
+.tablewrap{overflow-x:auto}
+
+/* Tool cards */
+.tool-card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; margin:1.4em 0; box-shadow:0 1px 4px rgba(60,50,30,.07)}
+.tool-card h3{margin-top:0}
+.tool-tag{display:inline-block; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; background:var(--clay); color:#fff; border-radius:20px; padding:2px 10px; font-weight:700; margin-bottom:6px}
+.tool-sub{color:var(--ink-soft); font-size:.92rem; margin-top:0}
+
+/* Assessment rows */
+.assess-row{border-top:1px solid var(--line); padding:12px 0}
+.assess-row:first-of-type{border-top:none}
+.assess-q{font-weight:600; margin-bottom:2px}
+.assess-d{font-size:.87rem; color:var(--ink-soft); margin-bottom:8px}
+.stopsign-flag{font-size:.7rem; font-weight:700; color:var(--red); text-transform:uppercase; letter-spacing:.06em; margin-left:6px}
+.seg{display:flex; gap:6px; flex-wrap:wrap}
+.seg button{border:1.5px solid var(--line); background:#fff; border-radius:20px; padding:5px 14px; font-size:.85rem; cursor:pointer; color:var(--ink-soft)}
+.seg button:hover{border-color:var(--sage)}
+.seg button.sel-green{background:var(--green-bg); border-color:var(--green); color:var(--green); font-weight:700}
+.seg button.sel-yellow{background:var(--yellow-bg); border-color:var(--yellow); color:var(--yellow); font-weight:700}
+.seg button.sel-red{background:var(--red-bg); border-color:var(--red); color:var(--red); font-weight:700}
+
+/* Screener option cards */
+.opt3{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:8px}
+.opt3 button{border:1.5px solid var(--line); background:#fff; border-radius:8px; padding:8px 10px; font-size:.8rem; cursor:pointer; text-align:left; line-height:1.35; color:var(--ink-soft)}
+.opt3 button b{display:block; font-size:.68rem; text-transform:uppercase; letter-spacing:.05em; margin-bottom:3px}
+.opt3 button:nth-child(1) b{color:var(--green)}
+.opt3 button:nth-child(2) b{color:var(--yellow)}
+.opt3 button:nth-child(3) b{color:var(--red)}
+.opt3 button.sel-green{background:var(--green-bg); border-color:var(--green)}
+.opt3 button.sel-yellow{background:var(--yellow-bg); border-color:var(--yellow)}
+.opt3 button.sel-red{background:var(--red-bg); border-color:var(--red)}
+
+/* Verdict */
+.verdict{border-radius:var(--radius); padding:14px 18px; margin-top:16px; font-size:.95rem; display:none}
+.verdict.show{display:block}
+.verdict.v-green{background:var(--green-bg); border:1.5px solid var(--green); color:#2c4a2c}
+.verdict.v-yellow{background:var(--yellow-bg); border:1.5px solid var(--yellow); color:#5f470f}
+.verdict.v-red{background:var(--red-bg); border:1.5px solid var(--red); color:#6e2417}
+.verdict .vh{font-weight:800; font-size:1.02rem; display:block; margin-bottom:4px}
+
+/* Calculator */
+.calc-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px 18px}
+.calc-grid label{font-size:.83rem; font-weight:600; color:var(--ink-soft); display:block}
+.calc-grid input{width:100%; padding:8px 10px; border:1.5px solid var(--line); border-radius:8px; font-size:1rem; margin-top:3px; background:#fff; color:var(--ink)}
+.calc-grid input:focus{outline:none; border-color:var(--sage)}
+.calc-section{font-size:.72rem; text-transform:uppercase; letter-spacing:.09em; color:var(--clay); font-weight:800; grid-column:1/-1; margin-top:10px; border-bottom:1px solid var(--sand); padding-bottom:3px}
+.calc-out{background:var(--sage-tint); border-radius:var(--radius); padding:16px 18px; margin-top:16px}
+.calc-out table{margin:.4em 0; font-size:.93rem}
+.calc-out td{border:none; border-bottom:1px dashed var(--line); background:none !important; padding:5px 4px}
+.calc-out tr.total td{border-bottom:none; font-weight:800; font-size:1.06rem; color:var(--sage-dark); border-top:2px solid var(--sage)}
+.calc-flag{margin-top:10px; font-size:.9rem; border-radius:8px; padding:10px 12px}
+.calc-flag.bad{background:var(--red-bg); color:#6e2417}
+.calc-flag.ok{background:var(--green-bg); color:#2c4a2c}
+
+/* Checklists */
+.check{display:flex; gap:10px; align-items:flex-start; padding:6px 4px; border-radius:7px; cursor:pointer}
+.check:hover{background:var(--sand)}
+.check input{margin-top:5px; accent-color:var(--sage); width:16px; height:16px; flex:0 0 16px; cursor:pointer}
+.check.done span{color:var(--ink-soft); text-decoration:line-through; text-decoration-color:rgba(90,90,80,.5)}
+.progress{height:9px; background:var(--sand); border-radius:6px; overflow:hidden; margin:6px 0 14px}
+.progress i{display:block; height:100%; background:var(--sage); width:0%; transition:width .25s}
+.phase-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap}
+.phase-head .pct{font-size:.82rem; color:var(--ink-soft); font-weight:700}
+.proof{background:var(--sand); border-radius:8px; padding:10px 14px; margin:8px 0 4px; font-size:.9rem}
+.proof b{color:var(--clay); font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; display:block}
+
+.btnrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+.btn{background:var(--sage-dark); color:#fff; border:none; border-radius:8px; padding:8px 16px; font-size:.88rem; cursor:pointer; font-weight:600}
+.btn.ghost{background:none; color:var(--sage-dark); border:1.5px solid var(--sage-dark)}
+.btn:hover{opacity:.9}
+
+details{border:1px solid var(--line); border-radius:var(--radius); padding:10px 16px; margin:.8em 0; background:#fff}
+details summary{cursor:pointer; font-weight:700; color:var(--sage-dark); font-family:Georgia,serif}
+details[open]{padding-bottom:14px}
+
+/* Forms & community */
+.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px 18px; margin-top:10px}
+.form-grid label{font-size:.83rem; font-weight:600; color:var(--ink-soft); display:block}
+.form-grid label.full{grid-column:1/-1}
+.form-grid input[type=text],.form-grid input[type=email],.form-grid textarea{width:100%; padding:9px 10px; border:1.5px solid var(--line); border-radius:8px; font-size:1rem; margin-top:3px; background:#fff; color:var(--ink); font-family:inherit}
+.form-grid textarea{min-height:110px; resize:vertical}
+.form-grid input:focus,.form-grid textarea:focus{outline:none; border-color:var(--sage)}
+.form-check{display:flex; gap:8px; align-items:flex-start; font-size:.88rem; color:var(--ink-soft); grid-column:1/-1}
+.form-check input{margin-top:4px; accent-color:var(--sage)}
+.form-msg{display:none; margin-top:12px; border-radius:8px; padding:11px 14px; font-size:.92rem}
+.form-msg.ok{display:block; background:var(--green-bg); color:#2c4a2c; border:1.5px solid var(--green)}
+.form-msg.err{display:block; background:var(--red-bg); color:#6e2417; border:1.5px solid var(--red)}
+.btn-fb{background:#1877F2; color:#fff; border:none; border-radius:8px; padding:10px 18px; font-size:.95rem; cursor:pointer; font-weight:700; text-decoration:none; display:inline-block}
+.btn-fb:hover{opacity:.92}
+.hp{position:absolute; left:-9999px; opacity:0; height:0; overflow:hidden}
+.lesson{border-left:3px solid var(--clay); padding:2px 0 2px 14px; margin:1em 0}
+.lesson .who{font-size:.8rem; color:var(--ink-soft); font-style:italic}
+
+.resource{margin:.9em 0; padding-left:12px; border-left:3px solid var(--sand)}
+.resource b{display:block}
+.resource .rd{font-size:.9rem; color:var(--ink-soft)}
+
+footer.bottom{border-top:3px solid var(--sand); margin-top:40px; padding:26px 34px 60px; color:var(--ink-soft); font-size:.88rem; max-width:820px}
+footer.bottom .sfgg{font-family:Georgia,serif; color:var(--sage-dark); font-weight:700; font-size:1rem}
+
+.memory-note{font-size:.78rem; color:var(--ink-soft); font-style:italic; margin-top:10px}
+
+/* Mobile */
+@media (max-width:900px){
+  #menuBtn{display:block}
+  nav.side{position:fixed; left:0; top:56px; bottom:0; background:var(--paper); z-index:40; transform:translateX(-105%); transition:transform .22s; box-shadow:4px 0 18px rgba(0,0,0,.12); width:280px; max-height:none; padding-bottom:100px}
+  nav.side.open{transform:translateX(0)}
+  main{padding:20px 18px 80px}
+  .opt3{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+  footer.bottom{padding:22px 18px 50px}
+}
+@media print{
+  header.top,nav.side,#menuBtn,.btnrow{display:none !important}
+  body{background:#fff; font-size:12px}
+  .tool-card{box-shadow:none; break-inside:avoid}
+  main{padding:0; max-width:none}
+  a{text-decoration:none; color:var(--ink)}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <span class="goat" aria-hidden="true">&#128016;</span>
+  <div class="titles">
+    <div class="t1">The Targeted Grazing Field Guide</div>
+    <div class="t2">From <a href="https://santafegoatguys.com" target="_blank" rel="noopener">Santa Fe Goat Guys</a> — for the grazier community</div>
+  </div>
+  <button id="menuBtn" onclick="document.getElementById('sidenav').classList.toggle('open')">Menu</button>
+</header>
+
+<div class="wrap">
+<nav class="side" id="sidenav">
+  <div class="navgroup">Start Here</div>
+  <a href="#top-intro">The central idea</a>
+  <a href="#how-to-use">How to use this guide</a>
+  <div class="navgroup">Interactive Tools</div>
+  <a class="tool" href="#tool-scorecard">&#9989; Launch Readiness Scorecard</a>
+  <a class="tool" href="#tool-screener">&#128678; Job Screener</a>
+  <a class="tool" href="#tool-calculator">&#129518; Minimum Price Calculator</a>
+  <a class="tool" href="#tool-90day">&#128197; 90-Day Launch Plan</a>
+  <div class="navgroup">The Guide</div>
+  <a href="#s1">1. What business you're in</a>
+  <a href="#s2">2. What a small herd can deliver</a>
+  <a href="#s3">3. Your first offer</a>
+  <a href="#s4">4. Pricing the operation</a>
+  <a href="#s5">5. Never quote blind</a>
+  <a href="#s6">6. The operating system</a>
+  <a href="#s7">7. Biosecurity</a>
+  <a href="#s8">8. Risk management</a>
+  <a href="#s9">9. Sell trust, not novelty</a>
+  <a href="#s10">10. Track the real numbers</a>
+  <a href="#s11">11. Grow only after it works</a>
+  <a href="#s12">12. Seven lessons</a>
+  <div class="navgroup">Your Region</div>
+  <a href="#region">Know your region</a>
+  <a href="#region-diligence">Regional due diligence</a>
+  <div class="navgroup">Field Checklists</div>
+  <a href="#appendix-a">First-conversation questions</a>
+  <a href="#appendix-b">Estimate &amp; agreement checklist</a>
+  <div class="navgroup">Learn More</div>
+  <a href="#resources">Recommended resources</a>
+  <a href="#learning">Learning without copying mistakes</a>
+  <div class="navgroup">Community</div>
+  <a class="tool" href="#lessons-field">&#128042; Lessons from the field</a>
+  <a class="tool" href="#connect">&#128172; Join the Facebook group</a>
+  <a class="tool" href="#connect-form">&#9993;&#65039; Updates &amp; questions</a>
+  <a class="tool" href="SFGG-Targeted-Grazing-Field-Guide.pdf" download>&#128196; Download the PDF</a>
+</nav>
+
+<main>
+
+<section id="top-intro">
+  <div class="kicker">A practical field guide</div>
+  <h1>Starting a Targeted Grazing Business</h1>
+  <p class="lede">For the owner of a small herd, a trailer, and a serious interest in building a service business. Based on operating lessons from Santa Fe Goat Guys.</p>
+
+  <div class="callout">
+    <span class="ct">The central idea</span>
+    Owning goats is not the business. The business is safely solving a landowner's vegetation problem, on schedule, without creating a new problem. The goats are the tool. Your judgment, systems, pricing, and reliability are what the customer buys.
+  </div>
+
+  <p class="disclaimer">This guide is educational and reflects one operator's experience. It is not legal, tax, veterinary, insurance, ecological, or regulatory advice. Verify all state, county, city, animal-health, fire, transport, and business requirements before accepting paid work.</p>
+</section>
+
+<section id="how-to-use">
+  <h2>How to Use This Guide</h2>
+  <p>Read this once from beginning to end. Then use the checklists before every estimate and job. The purpose is not to make the business sound easy. It is to help you discover, cheaply and safely, whether your herd, equipment, market, and temperament fit the work.</p>
+  <p>The interactive tools — the <a href="#tool-scorecard">readiness scorecard</a>, the <a href="#tool-screener">job screener</a>, the <a href="#tool-calculator">price calculator</a>, and the <a href="#tool-90day">90-day plan</a> — are built directly from the guide. Use them on your phone, in the field, before you commit to anything.</p>
+  <p>Prefer paper? <a href="SFGG-Targeted-Grazing-Field-Guide.pdf" download>Download the PDF companion</a> to print and keep in the truck. And if you're working through this for real, <a href="#connect">join the Goat and Sheep Grazers group on Facebook</a> — operators comparing notes beats reading alone.</p>
+  <div class="callout">
+    <span class="ct">An honest view from SFGG</span>
+    A couple dozen goats and a trailer are enough to test the model. They are not enough to promise every property can be treated profitably. Treat the first season as a controlled pilot, not as proof that you should immediately buy more goats.
+  </div>
+</section>
+
+<section id="tool-scorecard">
+  <div class="tool-card">
+    <span class="tool-tag">Interactive tool</span>
+    <h3>Launch Readiness Scorecard</h3>
+    <p class="tool-sub">Rate yourself honestly in each area. A "not yet" in any area marked <span class="stopsign-flag">stop sign</span> means fix it before advertising widely.</p>
+    <div id="scorecardRows"></div>
+    <div class="btnrow">
+      <button class="btn" onclick="scoreVerdict()">Show my verdict</button>
+      <button class="btn ghost" onclick="resetScorecard()">Reset</button>
+    </div>
+    <div class="verdict" id="scoreOut"></div>
+    <p class="memory-note">Answers live only on this page — they reset if you reload. Print or screenshot anything you want to keep.</p>
+  </div>
+</section>
+
+<section id="s1">
+  <h2>1. Decide What Business You Are Actually In</h2>
+  <p>Targeted grazing is the controlled use of livestock to accomplish a defined vegetation-management objective. The operator controls the animal type, density, timing, duration, frequency, and location. That is different from merely turning goats loose on forage.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Market</th><th>Good first-season fit?</th><th>Why / caution</th></tr>
+    <tr><td>Private rural and exurban properties</td><td><b>Best starting point</b></td><td>Fast decisions and small sites, but minimum pricing is essential.</td></tr>
+    <tr><td>Small vineyards, orchards, or farms</td><td>Conditional</td><td>Potential repeat work, but valuable plants, fencing, and timing create liability.</td></tr>
+    <tr><td>HOAs and open space</td><td>Later in first season</td><td>Good repeat potential; requires board sales, public safety, signage, and stronger insurance.</td></tr>
+    <tr><td>Municipal, school, institutional</td><td>Usually later</td><td>Credibility and acreage, but procurement, public interaction, and documentation are demanding.</td></tr>
+    <tr><td>Utilities, rights-of-way, solar</td><td>Advanced</td><td>Special hazards, access controls, insurance, and contract requirements.</td></tr>
+    <tr><td>Large wildfire-fuel projects</td><td>Not with a small herd alone</td><td>May require a larger herd, multiple crews, night security, water logistics, and performance specifications.</td></tr>
+  </table>
+  </div>
+  <div class="callout">
+    <span class="ct">Recommended first niche</span>
+    Begin with small private parcels close to home where mowing is difficult, brush is goat-palatable, access is safe, the owner can control dogs and people, and the expected result can be shown in photographs.
+  </div>
+</section>
+
+<section id="s2">
+  <h2>2. Understand What a Small Herd Can Actually Deliver</h2>
+  <p>Do not publish a universal acres-per-day claim. Consumption and visible progress change with animal size, vegetation species, plant moisture, density, slope, weather, supplemental feed, and the desired finish. A dry, sparse acre is not the same job as a dense blackberry thicket or a wet spring pasture.</p>
+  <h3>Promise the process, not an uncontrolled outcome</h3>
+  <ul>
+    <li>Define the treatment boundary and exclusions on a map or photograph.</li>
+    <li>Specify the planned herd size and estimated grazing window.</li>
+    <li>Describe the vegetation response you expect, including what will likely remain.</li>
+    <li>State that permanent weed eradication, bare-ground clearing, or guaranteed wildfire protection is not included.</li>
+    <li>Recommend follow-up methods where goats alone are insufficient.</li>
+  </ul>
+</section>
+
+<section id="tool-screener">
+  <div class="tool-card">
+    <span class="tool-tag">Interactive tool</span>
+    <h3>Job Screener: Green, Yellow, or Red?</h3>
+    <p class="tool-sub">For each characteristic of the job in front of you, pick the description that fits best. Use it during the first phone call and again after walking the site.</p>
+    <div id="screenerRows"></div>
+    <div class="btnrow">
+      <button class="btn" onclick="screenVerdict()">Screen this job</button>
+      <button class="btn ghost" onclick="resetScreener()">Reset</button>
+    </div>
+    <div class="verdict" id="screenOut"></div>
+  </div>
+</section>
+
+<section id="s3">
+  <h2>3. Build a Narrow, Professional First Offer</h2>
+  <p>The first offer should be simple enough to estimate repeatedly and specific enough that the customer understands what is being purchased.</p>
+  <h3>Included</h3>
+  <ul>
+    <li>Pre-job site assessment and written estimate.</li>
+    <li>Temporary electric-net setup when suitable.</li>
+    <li>Managed grazing by the stated herd for the stated period.</li>
+    <li>Daily animal, fence, water, and site checks.</li>
+    <li>Paddock changes reasonably required by forage and animal behavior.</li>
+    <li>Before-and-after photographs and a brief completion summary.</li>
+  </ul>
+  <h3>Excluded unless separately priced</h3>
+  <ul>
+    <li>Chainsaw work, mowing, herbicide, hauling, stump or dead-fuel removal.</li>
+    <li>Permanent fencing, erosion repair, reseeding, or restoration guarantees.</li>
+    <li>Around-the-clock staffing, public-event management, or traffic control.</li>
+    <li>Hazardous waste, old wire, glass, aggressive dogs, unsafe structures, or inaccessible water.</li>
+    <li>Schedule changes, extra mobilizations, or customer-requested work outside the mapped area.</li>
+  </ul>
+</section>
+
+<section id="s4">
+  <h2>4. Price the Operation, Not the Appetite of the Goats</h2>
+  <p>The customer is buying mobilization, setup, containment, water, daily care, risk management, equipment wear, administration, and opportunity cost. A per-goat-per-day number can be one internal input, but it should not become the only way you price.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Price component</th><th>What it must cover</th></tr>
+    <tr><td>Assessment / planning</td><td>Site visit, mapping, plant identification, estimate, contract, scheduling.</td></tr>
+    <tr><td>Mobilization</td><td>Truck and trailer time, fuel, loading, unloading, setup, teardown, and equipment wear.</td></tr>
+    <tr><td>Managed grazing</td><td>Herd use, daily labor, water, fence checks, paddock moves, animal care, documentation.</td></tr>
+    <tr><td>Complexity premium</td><td>Steep or wet ground, heavy brush, multiple paddocks, public exposure, night security, difficult access.</td></tr>
+    <tr><td>Travel</td><td>Mileage and operator time outside the included radius.</td></tr>
+    <tr><td>Contingency / margin</td><td>Repairs, weather disruption, unbillable time, overhead, owner pay, and profit.</td></tr>
+  </table>
+  </div>
+  <div class="callout warn">
+    <span class="ct">Minimum price test</span>
+    Before sending a quote, calculate all owner hours, helper hours, loaded truck-and-trailer miles, calendar days occupied, direct supplies, and a contribution toward annual insurance and equipment replacement. If the resulting owner pay and margin are unacceptable, raise the price or decline the job.
+  </div>
+</section>
+
+<section id="tool-calculator">
+  <div class="tool-card">
+    <span class="tool-tag">Interactive tool</span>
+    <h3>Minimum Price Calculator</h3>
+    <p class="tool-sub">Build a quote from your real numbers, then see what the job actually pays you per hour and per day. Every default below is illustrative — <b>not a rate recommendation</b>. Replace them with your own costs.</p>
+    <div class="calc-grid">
+      <div class="calc-section">The quote</div>
+      <label>Herd size (animals)<input type="number" id="c_goats" value="28" min="1"></label>
+      <label>Internal rate per animal per day ($)<input type="number" id="c_rate" value="8.50" min="0" step="0.25"></label>
+      <label>Days on site<input type="number" id="c_days" value="5" min="1"></label>
+      <label>Assessment, setup &amp; teardown ($)<input type="number" id="c_setup" value="450" min="0"></label>
+      <label>Complexity premium ($)<input type="number" id="c_complex" value="0" min="0"></label>
+      <label>Travel beyond included radius ($)<input type="number" id="c_travel" value="0" min="0"></label>
+      <div class="calc-section">The reality check</div>
+      <label>Total owner hours (assess, haul, setup, daily checks, moves, teardown, admin)<input type="number" id="c_hours" value="30" min="0"></label>
+      <label>Helper hours<input type="number" id="c_helphrs" value="0" min="0"></label>
+      <label>Helper rate ($/hr)<input type="number" id="c_helprate" value="20" min="0"></label>
+      <label>Direct supplies: fuel, feed, repairs, water ($)<input type="number" id="c_supplies" value="120" min="0"></label>
+      <label>Per-job contribution to insurance &amp; equipment replacement ($)<input type="number" id="c_overhead" value="150" min="0"></label>
+      <label>Owner pay you'd accept ($/hr)<input type="number" id="c_target" value="35" min="0"></label>
+    </div>
+    <div class="btnrow">
+      <button class="btn" onclick="calcPrice()">Run the numbers</button>
+    </div>
+    <div class="calc-out" id="calcOut" style="display:none"></div>
+    <p class="memory-note">The lesson of the worked example in the original guide: a price can look substantial while producing weak owner compensation after two hauling events, setup, daily checks, communication, and weather risk. Track actual time and revise every estimate.</p>
+  </div>
+</section>
+
+<section id="s5">
+  <h2>5. Never Quote Blind</h2>
+  <p>Photographs and satellite maps help screen a lead. They do not replace walking the site. The site visit is where you decide whether the work is biologically suitable, physically safe, contractually clear, and economically worthwhile.</p>
+  <h3>Site assessment checklist</h3>
+  <div id="siteChecks"></div>
+  <h3>Decline or postpone the job when&hellip;</h3>
+  <ul>
+    <li>There is no safe trailer movement or unload plan.</li>
+    <li>The customer will not control dogs, visitors, or workers.</li>
+    <li>Toxic plants or hazards cannot be reliably excluded.</li>
+    <li>The fence cannot be energized, monitored, or kept out of heavy traffic.</li>
+    <li>The expected result is impossible for goats alone.</li>
+    <li>The job would force animal welfare compromises.</li>
+    <li>The price needed to perform safely is unacceptable to the customer.</li>
+  </ul>
+</section>
+
+<section id="s6">
+  <h2>6. Build the Operating System Before Selling Hard</h2>
+  <p>A professional operation removes avoidable improvisation. Use the same pre-departure, setup, daily, move, emergency, and teardown checklists on every job.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>System</th><th>Minimum standard</th></tr>
+    <tr><td>Containment</td><td>Tested net, energizer, batteries/solar, adequate grounding, voltage tester, corner supports, spare net and repair kit.</td></tr>
+    <tr><td>Water</td><td>Tanks/troughs, hoses and fittings, transport capacity, backup containers, freeze/heat plan.</td></tr>
+    <tr><td>Handling</td><td>Panels or trailer gates for a loading funnel, halters, catch plan, count procedure, escape-recovery plan.</td></tr>
+    <tr><td>Animal health</td><td>Vet contact, health and ID records, first aid, thermometer, hoof tools, parasite monitoring, isolation plan.</td></tr>
+    <tr><td>Safety</td><td>Fire extinguisher, reflective gear, headlamps, signage, weather alerts, communication, emergency contacts.</td></tr>
+    <tr><td>Records</td><td>Signed agreement, map, site notes, photos, daily log, incident form, invoice, job-profit record.</td></tr>
+  </table>
+  </div>
+  <h3>Daily operating rhythm</h3>
+  <ul>
+    <li>Count the animals and inspect attitude, appetite, gait, eyes, feet, manure, injuries, and body condition.</li>
+    <li>Check water quantity and cleanliness.</li>
+    <li>Walk the complete fence and test voltage; correct brush contact, sagging, wildlife damage, and weak grounding.</li>
+    <li>Check weather, fire restrictions, wind, heat, flooding, and public activity.</li>
+    <li>Photograph progress from fixed points and record labor, problems, and changes.</li>
+    <li>Move or resize the paddock before hunger, boredom, overuse, or fence pressure creates trouble.</li>
+    <li>Tell the customer about material changes or delays the same day.</li>
+  </ul>
+</section>
+
+<section id="s7">
+  <h2>7. Add Biosecurity to the Business Model</h2>
+  <p>Moving animals from property to property exposes the herd to parasites, disease, toxic plants, contaminated water, sharp debris, and contact with other livestock. Biosecurity is not only an animal-health issue; it is a scheduling and profitability issue.</p>
+  <ul>
+    <li>Do not allow nose-to-nose contact with unknown sheep or goats unless deliberately managed.</li>
+    <li>Ask about livestock disease, recent animal movement, herbicide/pesticide use, contaminated soil, and toxic plants.</li>
+    <li>Keep health, identification, vaccination, hoof, fecal-test, treatment, and mortality records.</li>
+    <li>Clean manure, mud, seeds, and plant material from trailer, panels, boots, and equipment when weed or disease transfer is possible.</li>
+    <li>Establish a veterinarian-approved parasite program; avoid routine deworming without evidence and follow-up efficacy checks.</li>
+    <li>Have a quarantine and testing procedure for new animals before they join the working herd.</li>
+    <li>Build recovery days into the schedule when travel, poor forage, weather, or health concerns justify it.</li>
+  </ul>
+  <div class="callout warn">
+    <span class="ct">Do not let paid forage dictate animal welfare</span>
+    A customer site is not automatically adequate nutrition. Goats may selectively browse, trample, or refuse plants. Monitor body condition and rumen fill, and supplement or leave the site when the treatment objective conflicts with herd health.
+  </div>
+</section>
+
+<section id="s8">
+  <h2>8. Treat Risk Management as Part of the Product</h2>
+  <ul>
+    <li>Use an appropriate business entity, separate banking, accurate bookkeeping, and written tax guidance.</li>
+    <li>Carry commercial general liability that explicitly contemplates livestock working away from your premises.</li>
+    <li>Confirm commercial auto, trailer, care/custody/control, animal mortality, workers' compensation, and umbrella needs.</li>
+    <li>Use a signed agreement covering scope, exclusions, access, pets, water, weather, schedule, payment, photographs, damage reporting, and termination.</li>
+    <li>Collect a deposit when mobilization, scheduling, or procurement creates meaningful cost.</li>
+    <li>Keep animal identification and movement records and verify interstate rules before crossing state lines.</li>
+    <li>Create a written emergency plan for escape, injury, wildfire, flood, severe heat, road incident, predator attack, and customer interference.</li>
+  </ul>
+</section>
+
+<section id="s9">
+  <h2>9. Sell Trust, Not Novelty</h2>
+  <p>Goats get attention. Reliability wins the contract. Prospects want to know whether the animals will escape, whether the property will improve, whether dogs and children are safe, what the finished site will look like, and what happens when conditions change.</p>
+  <div class="callout">
+    <span class="ct">A clear prospect explanation</span>
+    "We use a managed herd inside temporary electric fencing to reduce selected vegetation. We inspect the property first, define the treatment area and expected result, then manage the animals, water, fencing, and paddock moves each day. Goats are especially useful where brush or terrain makes mechanical work difficult. They are not a complete replacement for every vegetation-management method, so we will tell you what they can and cannot accomplish."
+  </div>
+  <h3>Best early sales channels</h3>
+  <ul>
+    <li>Before-and-after photographs from consistent angles.</li>
+    <li>A Google Business Profile and simple website with service area, process, limitations, insurance, and inquiry form.</li>
+    <li>Referrals from landscapers, arborists, foresters, weed districts, watershed groups, conservation districts, property managers, and wildfire contractors.</li>
+    <li>Demonstration projects chosen for visibility and economics — not free work with no learning value.</li>
+    <li>Educational posts about vegetation timing, site preparation, dog safety, and integrated follow-up.</li>
+    <li>Customer reviews emphasizing communication, containment, care, and results.</li>
+  </ul>
+</section>
+
+<section id="tool-90day">
+  <div class="tool-card">
+    <span class="tool-tag">Interactive tool</span>
+    <h3>The 90-Day Launch Plan</h3>
+    <p class="tool-sub">Three phases, each with a gate. Don't move to the next phase until you can honestly check every proof item in the current one.</p>
+    <div id="planPhases"></div>
+    <div class="btnrow">
+      <button class="btn ghost" onclick="window.print()">Print my progress</button>
+      <button class="btn ghost" onclick="resetPlan()">Reset plan</button>
+    </div>
+    <p class="memory-note">Checkmarks live only on this page — they reset if you reload. Print this page to keep a dated copy.</p>
+  </div>
+</section>
+
+<section id="s10">
+  <h2>10. Track the Numbers That Tell the Truth</h2>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Measure</th><th>Question it answers</th></tr>
+    <tr><td>Revenue and deposit collected</td><td>Was the sale large enough and was cash collected on time?</td></tr>
+    <tr><td>Owner and helper hours</td><td>What did the work actually pay per labor hour?</td></tr>
+    <tr><td>Loaded miles and hauling hours</td><td>Is the service radius too broad or travel underpriced?</td></tr>
+    <tr><td>Setup, moves, and teardown time</td><td>Did complexity pricing cover field labor?</td></tr>
+    <tr><td>Calendar days occupied</td><td>What was the herd's opportunity cost?</td></tr>
+    <tr><td>Repairs, feed, bedding, water, consumables</td><td>Is pricing funding direct costs and replacement equipment?</td></tr>
+    <tr><td>Incidents and near misses</td><td>Which operating rule must change?</td></tr>
+    <tr><td>Lead source and closing rate</td><td>Which relationships produce profitable customers?</td></tr>
+    <tr><td>Repeat/referral potential</td><td>Is this durable demand or a novelty purchase?</td></tr>
+    <tr><td>Animal performance</td><td>Did the job preserve body condition, health, and behavior?</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="s11">
+  <h2>11. Grow Only After the System Works</h2>
+  <p>A larger herd can produce more work, but it also magnifies transport, fencing, water, feed, labor, predator, and cash-flow problems. Expansion should follow signed demand and proven operations.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Expand when&hellip;</th><th>Do not expand because&hellip;</th></tr>
+    <tr><td>You consistently decline profitable work during the season.</td><td>You assume more goats will repair weak pricing.</td></tr>
+    <tr><td>Repeat contracts can fill a larger herd's schedule.</td><td>You like buying livestock more than selling services.</td></tr>
+    <tr><td>Truck, trailer, labor, water, containment, and night systems are reliable.</td><td>One prospect mentioned a large future job.</td></tr>
+    <tr><td>Rates cover owner pay, maintenance, insurance, debt, winter feed, and profit.</td><td>You are already overwhelmed by moves, care, or cash flow.</td></tr>
+    <tr><td>You have a winter and shoulder-season plan.</td><td>You have not produced job-level profitability records.</td></tr>
+  </table>
+  </div>
+</section>
+
+<section id="s12">
+  <h2>12. The Seven Lessons SFGG Would Pass On</h2>
+  <p><strong>1. Start smaller than your ambition.</strong> A few successful local jobs teach more than broad advertising. Protect the herd and your reputation while you learn.</p>
+  <p><strong>2. Charge for complexity.</strong> Terrain, weather, access, dogs, public interaction, multiple paddocks, and travel are not details. They are the job.</p>
+  <p><strong>3. Define "done" before unloading.</strong> Put the map, treatment goal, likely remaining vegetation, exclusions, and customer responsibilities in writing.</p>
+  <p><strong>4. Containment is the first product.</strong> A beautiful ecological story does not matter if goats escape or a dog enters the paddock.</p>
+  <p><strong>5. Do not confuse forage with profit.</strong> Free feed can still be an unprofitable job once labor, hauling, equipment, and opportunity cost are counted.</p>
+  <p><strong>6. Build a mixed-tool network.</strong> The best answer may combine goats with mowing, tree work, herbicide, hand crews, seeding, or follow-up grazing.</p>
+  <p><strong>7. Seasonality is a business-model problem.</strong> Feed, insurance, debt, repairs, and animal care continue when customer demand slows. Summer revenue is not automatically distributable cash.</p>
+</section>
+
+<section id="region">
+  <h2>Know Your Region Before You Price It</h2>
+  <p>Grazing advice does not transfer cleanly between climates. What works in high-desert New Mexico can fail in a wet coastal valley, and a state is rarely one operating environment — western Oregon, the Cascades, and eastern Oregon differ as much from each other as they do from New Mexico. Before your first paid job, answer these questions for the exact county and watershed where you will operate.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Issue</th><th>Questions to answer for your region</th><th>Business implication</th></tr>
+    <tr><td>Climate and forage</td><td>How much moisture, when does vegetation grow and cure, how large are the seasonal swings?</td><td>Build regional and seasonal estimates. A wet-spring job may have far more biomass and mud than acreage suggests; a drought year changes everything.</td></tr>
+    <tr><td>Primary vegetation</td><td>Which plants dominate — and which are toxic, regulated as noxious weeds, or need repeated browsing?</td><td>Learn local plant identification, palatability, toxicity, and treatment timing. Never rely on a plant list from another region.</td></tr>
+    <tr><td>Soil and access</td><td>Rocky and dry, or saturated and steep? What do roads and ground do in each season?</td><td>Plan site-specific grounding, mud-season access, erosion care, and riparian protection.</td></tr>
+    <tr><td>Electric fencing</td><td>Does dry soil weaken grounding? Does fast wet growth or forest debris load the fence?</td><td>Carry a voltage tester, multiple ground rods, brush-clearing tools, and a setup design for both wet and dry conditions.</td></tr>
+    <tr><td>Parasites and hooves</td><td>Does local moisture and temperature raise internal-parasite or foot-rot pressure?</td><td>Use veterinarian-guided fecal monitoring, selective treatment, efficacy checks, hoof inspection, dry resting areas, and recovery time.</td></tr>
+    <tr><td>Predators and loose dogs</td><td>Coyotes, cougars, bears, wolves, domestic dogs — and what do local rules allow?</td><td>Do not assume one guardian or night strategy fits every location. Consult current wildlife rules and local producers.</td></tr>
+    <tr><td>Wildfire and market drivers</td><td>Is fuels reduction the main sales driver, or invasive plants, restoration, vineyards, parks?</td><td>Sell the local problem. The pitch that works in a fire-prone WUI is not the pitch that wins blackberry work.</td></tr>
+    <tr><td>Water and heat</td><td>Is water scarce — or abundant but legally and physically hard to access?</td><td>A visible water source is not a water plan. Confirm legal access, quality, delivery, storage, and backup.</td></tr>
+    <tr><td>Season length</td><td>What months have usable forage, passable access, and customer demand?</td><td>Model revenue by month. Longer green seasons do not eliminate winter feed or weather downtime.</td></tr>
+    <tr><td>Public and regulatory setting</td><td>What do the city, county, and state require for temporary commercial grazing, fencing, signage, animal health, and movement?</td><td>Check rules before each new service area. Owning livestock does not automatically authorize commercial grazing on every site.</td></tr>
+  </table>
+  </div>
+  <details>
+    <summary>Worked example: high-desert New Mexico vs. Oregon</summary>
+    <p>This guide began as advice from a northern New Mexico operator to a startup grazier in Oregon, and the contrast is instructive. Northern New Mexico means dry air, drought-limited forage, kochia and piñon-juniper understory, hard rocky ground with weak electrical grounding, water scarcity, and wildfire mitigation as the central market driver. Western Oregon means long wet periods, vigorous spring growth, blackberry, English ivy, poison oak and broom, saturated soils, elevated parasite and hoof pressure, and strong markets in invasive-plant control and restoration alongside fire work. Central and eastern Oregon land somewhere between — high desert with colder winters. Same species of animal, same equipment list, almost entirely different operating plan. That is the level of difference to expect any time you or your advice crosses a climate line.</p>
+  </details>
+</section>
+
+<section id="region-diligence">
+  <h2>Regional Due Diligence Before the First Paid Job</h2>
+  <div id="regionChecks"></div>
+  <div class="callout note">
+    <span class="ct">Crossing state lines?</span>
+    Most states require a Certificate of Veterinary Inspection issued within a set window (often 30 days) and may require an import permit for goats and sheep entering the state. Requirements can change quickly during animal-disease events. Call the destination state's department of agriculture animal health program and verify immediately before travel — not the week before, the day before.
+  </div>
+</section>
+
+<section id="appendix-a">
+  <h2>Field Checklist: First-Conversation Questions</h2>
+  <p>Work through these on the first phone call, before you spend a site visit.</p>
+  <div id="convChecks"></div>
+  <div class="btnrow"><button class="btn ghost" onclick="copyList('convChecks', this)">Copy questions to clipboard</button></div>
+</section>
+
+<section id="appendix-b">
+  <h2>Field Checklist: Estimate &amp; Agreement</h2>
+  <p>Every estimate and signed agreement should cover all of the following.</p>
+  <div id="agreeChecks"></div>
+  <div class="btnrow"><button class="btn ghost" onclick="copyList('agreeChecks', this)">Copy checklist to clipboard</button></div>
+</section>
+
+<section id="resources">
+  <h2>Recommended Learning Resources</h2>
+  <p>Start with practitioner experience, then use extension and veterinary sources to test what you hear. No single operator, podcast, handbook, or social channel should substitute for local plant knowledge, veterinarian guidance, insurance advice, and job-level records.</p>
+
+  <h3>Practitioner voices</h3>
+  <div class="resource"><b><a href="https://podcasts.apple.com/us/podcast/the-goat-grazing-podcast/id1813766083" target="_blank" rel="noopener">The Goat Grazing Podcast — Max Wade ("Cowboy Max")</a></b><span class="rd">Best practitioner-first resource for the operating realities of a goat-grazing company: startup, fencing, virtual fence, herd scale, contractors, and varied regional models. Listen with a notebook and compare each guest's herd size, climate, market, and labor model to your own.</span></div>
+  <div class="resource"><b><a href="https://www.youtube.com/@cowboymax4209" target="_blank" rel="noopener">Cowboy Max YouTube channel</a></b><span class="rd">Field videos and practical discussion from Max Wade of Galloping Goat Grazing. Useful for seeing equipment, behavior, and business topics rather than only reading theory.</span></div>
+  <div class="resource"><b><a href="https://www.goatsonthego.com/affiliate-faq" target="_blank" rel="noopener">Goats On The Go</a></b><span class="rd">A national network and affiliate model built around targeted grazing. Its public material is useful for understanding customer education and operating standards; evaluate the affiliate program as a business purchase.</span></div>
+  <div class="resource"><b><a href="https://www.facebook.com/share/g/19RCwNh2yi/" target="_blank" rel="noopener">Goat and Sheep Grazers group on Facebook</a></b><span class="rd">Our community group — working graziers comparing notes on containment, pricing, predators, plants, and the business side. Ask the questions this guide raises and hear how operators in other climates answer them.</span></div>
+
+  <h3>Handbooks and frameworks</h3>
+  <div class="resource"><b><a href="https://www.sheepusa.org/shop" target="_blank" rel="noopener">Targeted Grazing 101 — American Sheep Industry Association</a></b><span class="rd">A business-oriented handbook covering startup, logistics, animal husbandry, plant timing, and growth of a targeted-grazing operation. One of the best structured starting texts.</span></div>
+  <div class="resource"><b><a href="https://rangelands.org/targeted-grazing" target="_blank" rel="noopener">Targeted Grazing: A Natural Approach to Vegetation Management and Landscape Enhancement</a></b><span class="rd">The classic technical handbook on animal behavior, vegetation response, prescriptions, weeds, and monitoring. The ecological foundation beneath the service business.</span></div>
+  <div class="resource"><b><a href="https://rangelands.org/targeted-grazing" target="_blank" rel="noopener">Society for Range Management — Targeted Grazing Committee</a></b><span class="rd">Professional community, email list, webinars, videos, and current practitioner and research connections.</span></div>
+  <div class="resource"><b><a href="https://www.ncat.org/publication/attra-grazing-planning-manual-and-workbook/" target="_blank" rel="noopener">ATTRA Grazing Planning Manual and Workbook</a></b><span class="rd">A disciplined framework for resource assessment, written grazing plans, monitoring, and adjustment — useful even when the job is short-term targeted browsing.</span></div>
+  <div class="resource"><b><a href="https://agrilifeextension.tamu.edu/asset-external/targeted-grazing-with-goats-and-sheep/" target="_blank" rel="noopener">Texas A&amp;M AgriLife — Targeted Grazing with Goats and Sheep</a></b><span class="rd">A concise extension overview of management variables, infrastructure, and contract-grazing applications.</span></div>
+
+  <h3>Health and research</h3>
+  <div class="resource"><b><a href="https://www.wormx.info/" target="_blank" rel="noopener">American Consortium for Small Ruminant Parasite Control</a></b><span class="rd">Evidence-based parasite management, including selective treatment and resistance-aware practices. Find a veterinarian or extension professional to help interpret it locally.</span></div>
+  <div class="resource"><b><a href="https://projects.sare.org/sare_project/fnc19-1168/" target="_blank" rel="noopener">SARE project: A Comprehensive Exploration of Targeted Grazing with Goats</a></b><span class="rd">A replicable project that explicitly tracks startup and operating cost, customers, marketing, grazing plans, and troubleshooting — it treats the practice as a business experiment.</span></div>
+
+  <h3>Your regional equivalents — find these for your own state</h3>
+  <p style="font-size:.92rem; color:var(--ink-soft)">Every state has its own versions of the following. The Oregon links are kept as examples because this guide began as advice to an Oregon startup; substitute your own state's agencies and land-grant university.</p>
+  <div class="resource"><b>Your state department of agriculture — animal health, movement &amp; import requirements</b><span class="rd">The source to check before interstate movement or when disease-related restrictions change. Oregon example: <a href="https://www.oregon.gov/oda/animal-health-feeds-livestock-id/pages/default.aspx" target="_blank" rel="noopener">Oregon Dept. of Agriculture Animal Health</a>.</span></div>
+  <div class="resource"><b>Your state noxious weed program</b><span class="rd">Identify regulated weeds, management objectives, and potential agency partners. Oregon example: <a href="https://www.oregon.gov/oda/weeds/pages/default.aspx" target="_blank" rel="noopener">ODA Noxious Weed Program</a>.</span></div>
+  <div class="resource"><b>Your land-grant university extension service</b><span class="rd">County-level expertise on forage, livestock, and regional ecology. Oregon examples: <a href="https://forages.oregonstate.edu/oregon/topics/harvest/grazing/targeted-grazing%C2%A0" target="_blank" rel="noopener">OSU Forage Information System — Targeted Grazing</a>, <a href="https://smallfarms.oregonstate.edu/smallfarms/livestock/goats" target="_blank" rel="noopener">OSU Extension Small Farms — Goats</a>, and <a href="https://extension.oregonstate.edu/catalog/em-9302-introduction-pasture-grazing-management-western-oregon" target="_blank" rel="noopener">Pasture &amp; Grazing Management in Western Oregon</a>.</span></div>
+  <div class="resource"><b><a href="https://www.nrcs.usda.gov/" target="_blank" rel="noopener">USDA NRCS local field office</a></b><span class="rd">Ask about prescribed grazing, brush management, conservation planning, technical service providers, EQIP practices, and introductions to landowners or conservation partners. Understanding the standards improves proposals even when the landowner receives the payment.</span></div>
+</section>
+
+<section id="learning">
+  <h2>How to Learn Without Copying Someone Else's Mistakes</h2>
+  <ul>
+    <li>Ask every practitioner: what herd size, climate, vegetation, customer type, daily labor, service radius, and pricing structure are behind this advice?</li>
+    <li>Separate ecological effectiveness from business profitability. A treatment can work biologically and still lose money.</li>
+    <li>Watch for survivor bias. Social media shows successful paddocks more often than escapes, sick animals, unpaid invoices, and winter cash flow.</li>
+    <li>Take one useful idea at a time into a controlled pilot. Measure it before making it a company standard.</li>
+    <li>Build a local advisory circle: veterinarian, extension agent, weed specialist, conservation district or NRCS contact, insurance broker, mechanic, and one experienced grazing operator.</li>
+  </ul>
+  <div class="callout">
+    <span class="ct">The next move</span>
+    Choose one representative property near home. Walk it using the checklist. Build a written grazing prescription, operations plan, and estimate using real hours, miles, risks, and your region's conditions. Do not advertise broadly until the price and plan are strong enough that you would willingly repeat the same job ten times.
+  </div>
+</section>
+
+<section id="lessons-field">
+  <h2>Lessons from the Field</h2>
+  <p>The seven lessons above are what SFGG would pass on. This section is for what <em>you</em> would pass on. Every working grazier has at least one rule they learned the expensive way — a containment failure, a job that shouldn't have been quoted, a water plan that wasn't one. Send yours in. We review submissions and add the best ones here with credit, so the guide keeps getting smarter than any one operation could make it.</p>
+  <div class="tool-card">
+    <span class="tool-tag">Contribute</span>
+    <h3>Share a lesson from your operation</h3>
+    <p class="tool-sub">What do you know now that you wish someone had told you before your first paid job?</p>
+    <form id="lessonForm" onsubmit="return sendForm(event,'lessonForm','New field lesson submitted — Targeted Grazing Field Guide')">
+      <div class="form-grid">
+        <label>Your name<input type="text" name="name" required></label>
+        <label>Operation &amp; state (e.g. "High Lonesome Grazing, CO")<input type="text" name="operation"></label>
+        <label class="full">Email (so we can follow up — never published)<input type="email" name="email" required></label>
+        <label class="full">Your lesson<textarea name="lesson" required placeholder="The rule, and the story behind it if you're willing."></textarea></label>
+        <label class="form-check"><input type="checkbox" name="permission" value="yes, may publish with credit" required><span>You may publish this lesson in the guide, credited to me and my operation.</span></label>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="btnrow"><button class="btn" type="submit">Send my lesson</button></div>
+      <div class="form-msg" id="lessonForm-msg"></div>
+    </form>
+  </div>
+</section>
+
+<section id="connect">
+  <h2>Join the Grazier Community</h2>
+  <p>The fastest way to shorten your learning curve is talking to people doing the work in a different climate, herd size, and market than yours. We run a Facebook group for exactly that — goat and sheep graziers comparing notes on containment, pricing, predators, plants, and the business side nobody warns you about.</p>
+  <p style="margin:18px 0"><a class="btn-fb" href="https://www.facebook.com/share/g/19RCwNh2yi/" target="_blank" rel="noopener">Join the Goat and Sheep Grazers group on Facebook &rarr;</a></p>
+
+  <div class="tool-card" id="connect-form">
+    <span class="tool-tag">Stay in touch</span>
+    <h3>Updates &amp; questions</h3>
+    <p class="tool-sub">Get an email when the guide is updated with new tools or field lessons — or ask us anything about starting your grazing business. We read everything.</p>
+    <form id="contactForm" onsubmit="return sendForm(event,'contactForm','Field Guide signup / question — Targeted Grazing Field Guide')">
+      <div class="form-grid">
+        <label>Your name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label class="full">Where are you grazing (or planning to)?<input type="text" name="region"></label>
+        <label class="full">Question or note (optional)<textarea name="message" placeholder="What are you working on? What's in your way?"></textarea></label>
+        <label class="form-check"><input type="checkbox" name="updates" value="yes, add me to the update list" checked><span>Email me when the guide gets a meaningful update. No marketing drip, just guide news.</span></label>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="btnrow"><button class="btn" type="submit">Send</button></div>
+      <div class="form-msg" id="contactForm-msg"></div>
+    </form>
+  </div>
+</section>
+</main>
+</div>
+
+<footer class="bottom">
+  <div class="sfgg">Santa Fe Goat Guys</div>
+  <p>This field guide is shared freely with the goat and sheep grazing community, based on our own operating lessons in northern New Mexico. If it helps you build something good, that's the point. Questions, corrections, or lessons of your own to add? Use the <a href="#connect-form">form above</a>, reach us through <a href="https://santafegoatguys.com" target="_blank" rel="noopener">santafegoatguys.com</a>, or join the <a href="https://www.facebook.com/share/g/19RCwNh2yi/" target="_blank" rel="noopener">Goat and Sheep Grazers group on Facebook</a>. A printable <a href="SFGG-Targeted-Grazing-Field-Guide.pdf" download>PDF of the full guide</a> is also available.</p>
+  <p>This guide is educational and reflects one operator's experience. It is not legal, tax, veterinary, insurance, ecological, or regulatory advice. Verify all state, county, city, animal-health, fire, transport, and business requirements before accepting paid work. Resource and regulatory references were reviewed in July 2026 and may have changed.</p>
+</footer>
+
+<script>
+/* ---------- Launch Readiness Scorecard ---------- */
+var SCORE_AREAS = [
+ {a:"Herd", d:"Animals are healthy, accustomed to electric net, load reliably, and can be counted and handled by one or two people.", stop:false},
+ {a:"Containment", d:"You have enough tested net, an effective energizer and ground system, spare components, and a backup enclosure plan.", stop:true},
+ {a:"Water", d:"You can deliver and store enough water even when a customer's hose, well, or access fails.", stop:false},
+ {a:"Transport", d:"Truck, hitch, trailer, tires, brakes, gates, lights, insurance, and loading procedures are ready for commercial use.", stop:true},
+ {a:"Animal care", d:"You have a veterinarian relationship, health records, parasite plan, hoof-care plan, first aid, and emergency transport plan.", stop:true},
+ {a:"Predators and dogs", d:"You have a realistic night plan and a written customer requirement for controlling dogs.", stop:false},
+ {a:"Business & insurance", d:"Entity, bank account, bookkeeping, insurance, contract, tax treatment, and invoicing are in place.", stop:true},
+ {a:"Sales", d:"You can explain the result, exclusions, price, and customer responsibilities without calling the goats a magic solution.", stop:false},
+ {a:"Cash", d:"You can cover feed, repairs, insurance, and animal care if paid work is delayed or seasonal.", stop:true}
+];
+var scoreState = {};
+function renderScorecard(){
+  var h = "";
+  SCORE_AREAS.forEach(function(r,i){
+    h += '<div class="assess-row"><div class="assess-q">'+r.a+(r.stop?'<span class="stopsign-flag">&#9940; stop sign</span>':'')+'</div>'
+      +'<div class="assess-d">Ready means: '+r.d+'</div>'
+      +'<div class="seg" id="sc'+i+'">'
+      +'<button onclick="setScore('+i+',2,this)">Ready</button>'
+      +'<button onclick="setScore('+i+',1,this)">Partly</button>'
+      +'<button onclick="setScore('+i+',0,this)">Not yet</button>'
+      +'</div></div>';
+  });
+  document.getElementById("scorecardRows").innerHTML = h;
+}
+function setScore(i,v,btn){
+  scoreState[i]=v;
+  var btns = document.getElementById("sc"+i).children;
+  for(var b=0;b<btns.length;b++) btns[b].className="";
+  btn.className = v===2?"sel-green":(v===1?"sel-yellow":"sel-red");
+}
+function scoreVerdict(){
+  var out = document.getElementById("scoreOut");
+  var answered = Object.keys(scoreState).length;
+  if(answered < SCORE_AREAS.length){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">Rate every area first</span>You have answered '+answered+' of '+SCORE_AREAS.length+' areas. An honest "not yet" is more useful than a blank.';
+    out.scrollIntoView({behavior:"smooth",block:"nearest"});
+    return;
+  }
+  var stopFails=[], partials=[], fails=[];
+  SCORE_AREAS.forEach(function(r,i){
+    if(scoreState[i]===0){ fails.push(r.a); if(r.stop) stopFails.push(r.a); }
+    else if(scoreState[i]===1){ partials.push(r.a); }
+  });
+  if(stopFails.length){
+    out.className="verdict show v-red";
+    out.innerHTML='<span class="vh">&#9940; Stop sign: do not advertise widely yet</span>"Not yet" in a stop-sign area — <b>'+stopFails.join(", ")+'</b> — means fix it before taking paid work. A failure in containment, transport, animal health, insurance, or cash reserves doesn’t just cost money; it can hurt animals, customers, and your name.'+(partials.length?' Also shore up: '+partials.join(", ")+'.':'');
+  } else if(fails.length || partials.length >= 3){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">&#9888;&#65039; Close, but not launch-ready</span>Nothing here should stop you from preparing, piloting on your own place, and lining up your first small local job — but tighten these before selling hard: <b>'+fails.concat(partials).join(", ")+'</b>.';
+  } else if(partials.length){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">&#9888;&#65039; Nearly there</span>No stop signs. Finish the partial areas — <b>'+partials.join(", ")+'</b> — while you run your first controlled pilot jobs close to home.';
+  } else {
+    out.className="verdict show v-green";
+    out.innerHTML='<span class="vh">&#9989; Launch-ready — as a pilot</span>Every area checks out. Now treat the first season as a controlled pilot: small jobs, close to home, every hour and mile recorded. Ready is not the same as proven.';
+  }
+  out.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+function resetScorecard(){
+  scoreState={}; renderScorecard();
+  var o=document.getElementById("scoreOut"); o.className="verdict"; o.innerHTML="";
+}
+
+/* ---------- Job Screener ---------- */
+var SCREEN_ROWS = [
+ {c:"Access", g:"Safe trailer entry and turnaround", y:"Requires careful backing or road control", r:"No safe unload, turnaround, or exit"},
+ {c:"Vegetation", g:"Known palatable brush and weeds", y:"Mixed vegetation or uncertain timing", r:"Known toxic plants cannot be isolated"},
+ {c:"Containment", g:"Clear net route and good energizer setup", y:"Rocky, wet, brushy, or many corners", r:"Fence cannot be energized or checked daily"},
+ {c:"People / dogs", g:"Owner controls access and pets", y:"Neighbors or occasional visitors", r:"Uncontrolled dogs or heavy public use"},
+ {c:"Result expected", g:"Reduction and suppression", y:"Customer expects manicured appearance", r:"Customer expects total clearing or eradication"},
+ {c:"Economics", g:"Meets minimum price near home", y:"Travel or multiple moves add cost", r:"Customer will not pay for safe execution"}
+];
+var screenState = {};
+function renderScreener(){
+  var h="";
+  SCREEN_ROWS.forEach(function(r,i){
+    h += '<div class="assess-row"><div class="assess-q">'+r.c+'</div><div class="opt3" id="scr'+i+'">'
+      +'<button onclick="setScreen('+i+',0,this)"><b>Green</b>'+r.g+'</button>'
+      +'<button onclick="setScreen('+i+',1,this)"><b>Yellow</b>'+r.y+'</button>'
+      +'<button onclick="setScreen('+i+',2,this)"><b>Red</b>'+r.r+'</button>'
+      +'</div></div>';
+  });
+  document.getElementById("screenerRows").innerHTML=h;
+}
+function setScreen(i,v,btn){
+  screenState[i]=v;
+  var btns=document.getElementById("scr"+i).children;
+  for(var b=0;b<btns.length;b++) btns[b].classList.remove("sel-green","sel-yellow","sel-red");
+  btn.classList.add(v===0?"sel-green":(v===1?"sel-yellow":"sel-red"));
+}
+function screenVerdict(){
+  var out=document.getElementById("screenOut");
+  var answered=Object.keys(screenState).length;
+  if(answered<SCREEN_ROWS.length){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">Answer all six first</span>'+answered+' of '+SCREEN_ROWS.length+' answered. If you can’t answer one yet, that’s a question for the first phone call or the site walk.';
+    out.scrollIntoView({behavior:"smooth",block:"nearest"});
+    return;
+  }
+  var reds=[], yellows=[];
+  SCREEN_ROWS.forEach(function(r,i){
+    if(screenState[i]===2) reds.push(r.c);
+    else if(screenState[i]===1) yellows.push(r.c);
+  });
+  if(reds.length){
+    out.className="verdict show v-red";
+    out.innerHTML='<span class="vh">&#128308; Decline or restructure this job</span>Red on <b>'+reds.join(", ")+'</b>. A red light is not a pricing problem — it’s a safety, welfare, or expectations problem. Either the condition changes (owner controls the dogs, toxic plants get fenced out, expectations get rewritten) or you walk away. Saying no to this job is how you stay in business for the next one.';
+  } else if(yellows.length >= 3){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">&#128993; Proceed only with eyes open — and price it fully</span>Three or more yellows (<b>'+yellows.join(", ")+'</b>) stack up. Each one adds labor, risk, or communication load. Quote it with an explicit complexity premium, put the tricky parts in writing, and be willing to lose the bid.';
+  } else if(yellows.length){
+    out.className="verdict show v-yellow";
+    out.innerHTML='<span class="vh">&#128993; Workable — charge for the complexity</span>Yellow on <b>'+yellows.join(", ")+'</b>. That’s not a reason to decline, but it is a line item. Cover it in the price and in the agreement, not in your unpaid time.';
+  } else {
+    out.className="verdict show v-green";
+    out.innerHTML='<span class="vh">&#128994; Green across the board</span>This is the kind of job to build the business on: safe access, known plants, clean containment, controlled site, realistic expectations, and a price that works. Confirm it all on the site walk — photos and satellite maps screen a lead, they don’t replace walking the ground.';
+  }
+  out.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+function resetScreener(){
+  screenState={}; renderScreener();
+  var o=document.getElementById("screenOut"); o.className="verdict"; o.innerHTML="";
+}
+
+/* ---------- Minimum Price Calculator ---------- */
+function num(id){ var v=parseFloat(document.getElementById(id).value); return isNaN(v)?0:v; }
+function money(n){ return "$"+n.toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:0}); }
+function calcPrice(){
+  var goats=num("c_goats"), rate=num("c_rate"), days=num("c_days"),
+      setup=num("c_setup"), complex=num("c_complex"), travel=num("c_travel"),
+      hours=num("c_hours"), helphrs=num("c_helphrs"), helprate=num("c_helprate"),
+      supplies=num("c_supplies"), overhead=num("c_overhead"), target=num("c_target");
+  var herd = goats*rate*days;
+  var price = herd+setup+complex+travel;
+  var helperCost = helphrs*helprate;
+  var netToOwner = price-helperCost-supplies-overhead;
+  var perDay = days>0 ? price/days : 0;
+  var hourly = hours>0 ? netToOwner/hours : 0;
+  var out=document.getElementById("calcOut");
+  var rows = '<table>'
+    +'<tr><td>Herd service ('+goats+' &times; '+money2(rate)+' &times; '+days+' days)</td><td style="text-align:right">'+money(herd)+'</td></tr>'
+    +'<tr><td>Assessment, setup &amp; teardown</td><td style="text-align:right">'+money(setup)+'</td></tr>'
+    +(complex?'<tr><td>Complexity premium</td><td style="text-align:right">'+money(complex)+'</td></tr>':'')
+    +(travel?'<tr><td>Travel beyond included radius</td><td style="text-align:right">'+money(travel)+'</td></tr>':'')
+    +'<tr class="total"><td>Customer price</td><td style="text-align:right">'+money(price)+'</td></tr>'
+    +'</table>'
+    +'<table>'
+    +'<tr><td>Gross per occupied calendar day</td><td style="text-align:right">'+money(perDay)+'</td></tr>'
+    +(helperCost?'<tr><td>Less helper labor ('+helphrs+' hrs &times; '+money2(helprate)+')</td><td style="text-align:right">&minus;'+money(helperCost)+'</td></tr>':'')
+    +'<tr><td>Less direct supplies</td><td style="text-align:right">&minus;'+money(supplies)+'</td></tr>'
+    +'<tr><td>Less insurance &amp; equipment contribution</td><td style="text-align:right">&minus;'+money(overhead)+'</td></tr>'
+    +'<tr class="total"><td>Left for owner pay &amp; margin ('+hours+' owner hrs)</td><td style="text-align:right">'+money(netToOwner)+' &nbsp;(&asymp;'+money(hourly)+'/hr)</td></tr>'
+    +'</table>';
+  var flag;
+  if(netToOwner<=0){
+    flag='<div class="calc-flag bad"><b>This job pays you nothing.</b> After helper labor, supplies, and overhead contribution, there is no owner pay left. Raise the price or decline the job — do not subsidize a customer’s brush problem with your own labor.</div>';
+  } else if(hourly<target){
+    flag='<div class="calc-flag bad"><b>Below your minimum.</b> This works out to about '+money(hourly)+'/hour for your '+hours+' hours, against the '+money(target)+'/hour you said you’d accept. Per the minimum price test: raise the price, reduce the scope, or decline. A price can look substantial and still underpay the operator.</div>';
+  } else {
+    flag='<div class="calc-flag ok"><b>Clears your minimum.</b> About '+money(hourly)+'/hour for your time after direct costs — above your '+money(target)+'/hour floor. Now confirm the hour and mile estimates are honest, and track actuals so the next quote is sharper.</div>';
+  }
+  out.style.display="block";
+  out.innerHTML=rows+flag;
+}
+function money2(n){ return "$"+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}); }
+
+/* ---------- Checklists ---------- */
+function renderChecklist(elId, items){
+  var h="";
+  items.forEach(function(t,i){
+    h+='<label class="check"><input type="checkbox" onchange="this.parentNode.classList.toggle(\'done\',this.checked); updatePlanBars()"><span>'+t+'</span></label>';
+  });
+  document.getElementById(elId).innerHTML=h;
+}
+var SITE_CHECKS=[
+ "Exact boundary, usable acreage, sensitive areas, and plants to protect.",
+ "Vegetation species, density, height, growth stage, moisture, dead material, and toxic-plant concerns.",
+ "Slope, mud, loose rock, holes, cliffs, drainage channels, waterways, and erosion risk.",
+ "Trailer route, road condition, gate width, overhead clearance, turnaround, and emergency exit.",
+ "Water source, hose reach, flow, storage, trough placement, and backup water plan.",
+ "Fence route, grounding conditions, corners, gates, brush contact, and escape pressure points.",
+ "Roads, neighbors, loose dogs, livestock, wildlife, children, hikers, bicycles, and public access.",
+ "Night plan, guardian-animal plan, predator pressure, shade or shelter, and severe-weather plan.",
+ "Trash, wire, glass, machinery, irrigation, poisonous ornamentals, structures, and contamination.",
+ "Customer's visual definition of success, deadline, follow-up plan, and authority to approve work."
+];
+var REGION_CHECKS=[
+ "Call your state department of agriculture's animal health program and confirm identification, movement, interstate entry, and record requirements for your herd.",
+ "If moving animals across a state line, verify the current Certificate of Veterinary Inspection, import permit or eCVI, official identification, and any emergency disease restrictions before movement.",
+ "Ask the city and county whether temporary commercial grazing, electric fencing, signage, road access, or public-property work requires special approval.",
+ "Contact the county weed district, soil and water conservation district, university extension office, local fire district, watershed council, and NRCS field office.",
+ "Build a local toxic-plant and noxious-weed reference. Do not rely on a plant list from another region.",
+ "Establish a veterinarian relationship and a climate-appropriate parasite and hoof protocol before scheduling consecutive jobs.",
+ "Create separate pricing assumptions for each distinct operating zone you serve (wet vs. dry, near vs. far, easy vs. hard access).",
+ "Develop cleaning protocols so the trailer, nets, boots, and animals do not carry weed seed or contaminated material between properties."
+];
+var CONV_CHECKS=[
+ "Where is the property, and what exact area should be treated?",
+ "What vegetation is the concern, and what is its growth stage now?",
+ "What does a successful result look like? What may remain?",
+ "Has the property been grazed, mowed, sprayed, burned, or cleared recently?",
+ "Can a truck and livestock trailer safely enter, turn, unload, and leave?",
+ "What water is available, and what is the backup?",
+ "Are there dogs, livestock, children, tenants, workers, roads, or public access?",
+ "Which plants, trees, gardens, irrigation, structures, or habitat must be protected?",
+ "Are there known hazards, toxic plants, contaminated areas, old wire, cliffs, or unstable ground?",
+ "What timing matters, and who can sign the agreement?",
+ "What follow-up work is planned after the goats leave?"
+];
+var AGREE_CHECKS=[
+ "Customer and legal property address.",
+ "Mapped treatment area and exclusions.",
+ "Vegetation objective and non-guaranteed expected result.",
+ "Planned herd size and estimated dates and duration.",
+ "Included assessment, setup, daily management, moves, documentation, and teardown.",
+ "Customer duties for access, dogs, people, water, hazards, and notifications.",
+ "Excluded services and recommended follow-up.",
+ "Price, deposit, taxes, change-order process, payment schedule, and late-payment terms.",
+ "Weather, fire restriction, animal welfare, cancellation, and termination language.",
+ "Insurance, damage reporting, emergency access, photography, and signature provisions."
+];
+function copyList(elId, btn){
+  var items=[];
+  document.querySelectorAll("#"+elId+" .check span").forEach(function(s){ items.push("• "+s.textContent); });
+  var t = items.join("\n");
+  function done(){ var old=btn.textContent; btn.textContent="Copied!"; setTimeout(function(){btn.textContent=old;},1600); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done); }
+  else { var ta=document.createElement("textarea"); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta); done(); }
+}
+
+/* ---------- 90-Day Plan ---------- */
+var PLAN=[
+ {title:"Days 1–30: Prepare", acts:[
+   "Complete legal, entity, and insurance review.",
+   "Train the herd to electric net and to loading.",
+   "Inspect truck, trailer, nets, energizers, and water equipment.",
+   "Create the job packet: agreement, site checklist, daily log, incident form, invoice.",
+   "Calculate your written minimum price.",
+   "Identify local plants, toxic species, and regional risks."
+ ], proofs:[
+   "A safe mock setup completed on your own or a friendly property.",
+   "A successful loading drill.",
+   "Signed insurance confirmation in hand.",
+   "Complete job packet printed and ready.",
+   "Written minimum-price calculation done."
+ ]},
+ {title:"Days 31–60: Pilot", acts:[
+   "Run 2–4 small, close, controlled jobs.",
+   "Track every hour, mile, paddock move, repair, animal issue, and customer question.",
+   "Photograph before and after from fixed points on every job.",
+   "Revise the checklists after every job."
+ ], proofs:[
+   "At least two documented jobs with before/after photos.",
+   "An actual profit-and-loss record for each job.",
+   "A revised checklist reflecting what went wrong.",
+   "Honest customer feedback collected."
+ ]},
+ {title:"Days 61–90: Repeat", acts:[
+   "Pursue referrals and one repeat or seasonal account.",
+   "Publish useful content (vegetation timing, site prep, dog safety).",
+   "Tighten your service area and decline criteria."
+ ], proofs:[
+   "Evidence that at least one customer type will pay a price that covers labor, overhead, risk, off-season costs, and profit."
+ ]}
+];
+function renderPlan(){
+  var h="";
+  PLAN.forEach(function(p,pi){
+    h+='<div class="plan-phase" id="phase'+pi+'"><div class="phase-head"><h3 style="margin:14px 0 2px">'+p.title+'</h3><span class="pct" id="pct'+pi+'">0%</span></div>'
+      +'<div class="progress"><i id="bar'+pi+'"></i></div><div class="phase-checks" id="pacts'+pi+'">';
+    p.acts.forEach(function(a){
+      h+='<label class="check"><input type="checkbox" data-phase="'+pi+'" onchange="this.parentNode.classList.toggle(\'done\',this.checked); updatePlanBars()"><span>'+a+'</span></label>';
+    });
+    h+='</div><div class="proof"><b>Proof required before moving on</b><div id="pproof'+pi+'">';
+    p.proofs.forEach(function(a){
+      h+='<label class="check"><input type="checkbox" data-phase="'+pi+'" onchange="this.parentNode.classList.toggle(\'done\',this.checked); updatePlanBars()"><span>'+a+'</span></label>';
+    });
+    h+='</div></div></div>';
+  });
+  document.getElementById("planPhases").innerHTML=h;
+}
+function updatePlanBars(){
+  PLAN.forEach(function(p,pi){
+    var boxes=document.querySelectorAll('#phase'+pi+' input[type=checkbox]');
+    if(!boxes.length) return;
+    var done=0; boxes.forEach(function(b){ if(b.checked) done++; });
+    var pct=Math.round(100*done/boxes.length);
+    var bar=document.getElementById("bar"+pi), lbl=document.getElementById("pct"+pi);
+    if(bar) bar.style.width=pct+"%";
+    if(lbl) lbl.textContent=pct+"%"+(pct===100?" ✅ gate cleared":"");
+  });
+}
+function resetPlan(){ renderPlan(); }
+
+/* ---------- Forms (FormSubmit AJAX -> info@sfgoatguys.com) ---------- */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/info@sfgoatguys.com";
+function sendForm(ev, formId, subject){
+  ev.preventDefault();
+  var form = document.getElementById(formId);
+  var msg = document.getElementById(formId+"-msg");
+  if(form.querySelector(".hp input, input[name=_honey]") && form.querySelector("input[name=_honey]").value){ return false; }
+  var data = { _subject: subject, _template: "table" };
+  form.querySelectorAll("input[type=text],input[type=email],textarea").forEach(function(el){
+    if(el.name && el.name!=="_honey") data[el.name] = el.value;
+  });
+  form.querySelectorAll("input[type=checkbox]").forEach(function(el){
+    data[el.name] = el.checked ? el.value : "no";
+  });
+  var btn = form.querySelector("button[type=submit]");
+  var old = btn.textContent; btn.textContent = "Sending…"; btn.disabled = true;
+  fetch(FORM_ENDPOINT, {
+    method:"POST",
+    headers:{ "Content-Type":"application/json", "Accept":"application/json" },
+    body: JSON.stringify(data)
+  }).then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(function(){
+    msg.className = "form-msg ok";
+    msg.textContent = "Sent — thank you. We read everything and reply to real questions.";
+    form.reset();
+  }).catch(function(){
+    msg.className = "form-msg err";
+    msg.innerHTML = "That didn't go through. Email us directly instead: <a href='mailto:info@sfgoatguys.com'>info@sfgoatguys.com</a>";
+  }).finally(function(){ btn.textContent = old; btn.disabled = false; });
+  return false;
+}
+
+/* ---------- Nav (mobile close on click) ---------- */
+document.querySelectorAll("nav.side a").forEach(function(a){
+  a.addEventListener("click",function(){ document.getElementById("sidenav").classList.remove("open"); });
+});
+
+/* ---------- Init ---------- */
+renderScorecard();
+renderScreener();
+renderChecklist("siteChecks", SITE_CHECKS);
+renderChecklist("regionChecks", REGION_CHECKS);
+renderChecklist("convChecks", CONV_CHECKS);
+renderChecklist("agreeChecks", AGREE_CHECKS);
+renderPlan();
+</script>
+</body>
+</html>

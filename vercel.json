@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/share", "destination": "/api/share" },
+    { "source": "/field-guide", "destination": "/field-guide.html" },
     { "source": "/((?!api/.*|share).*)", "destination": "/index.html" }
   ]
 }
