@@ -86,6 +86,17 @@ export default function Navbar() {
             >
               Wildfire Readiness
             </Link>
+            {/* Static page served from public/ via vercel.json rewrite — plain <a>, not <Link> */}
+            <a
+              href="/field-guide"
+              className={`text-sm font-medium transition-colors ${
+                scrolled
+                  ? 'text-gray-600 hover:text-green-700'
+                  : 'text-white/90 hover:text-white'
+              }`}
+            >
+              Field Guide
+            </a>
             <a
               href={resolveHref('#contact')}
               className="bg-green-700 hover:bg-green-800 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-colors"
@@ -139,6 +150,13 @@ export default function Navbar() {
             >
               Wildfire Readiness
             </Link>
+            <a
+              href="/field-guide"
+              onClick={() => setMobileOpen(false)}
+              className="block text-gray-600 hover:text-green-700 font-medium py-2"
+            >
+              Field Guide
+            </a>
             <a
               href={resolveHref('#contact')}
               onClick={() => setMobileOpen(false)}

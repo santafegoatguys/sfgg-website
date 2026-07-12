@@ -100,6 +100,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                {/* Static page served from public/ — plain <a>, not <Link> */}
+                <a href="/field-guide" className="hover:text-green-400 text-sm transition-colors">
+                  Grazier Field Guide
+                </a>
+              </li>
+              <li>
                 <a href="https://fireready.ai" target="_blank" rel="noopener noreferrer" className="hover:text-orange-400 text-sm transition-colors">
                   FireReady
                 </a>
