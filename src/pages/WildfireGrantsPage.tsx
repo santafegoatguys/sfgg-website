@@ -54,7 +54,7 @@ const STEPS = [
     step: '01',
     title: 'Start with a FireReady Assessment',
     description:
-      'A free FireReady.ai risk score — or a $39 full report — documents your risk with FEMA data for your exact location. That risk evidence is the foundation of any grant application.',
+      'A free FireReady.ai risk score and action plan documents your risk with FEMA data for your exact location. That risk evidence is the foundation of any grant application.',
   },
   {
     icon: ClipboardCheck,
