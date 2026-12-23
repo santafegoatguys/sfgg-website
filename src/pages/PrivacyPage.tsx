@@ -1,8 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import Navbar from '../components/Navbar'
-import Footer from '../components/Footer'
+import ClosingFooter from '../components/ClosingFooter'
 
 export default function PrivacyPage() {
   useEffect(() => {
@@ -13,15 +12,13 @@ export default function PrivacyPage() {
     <div className="min-h-screen bg-white">
       <Helmet>
         <title>Privacy Policy | Santa Fe Goat Guys</title>
-        <meta name="description" content="Privacy policy for Santa Fe Goat Guys. Learn how we collect and use your information when you request a grazing quote." />
+        <meta name="description" content="Privacy policy for Santa Fe Goat Guys." />
         <link rel="canonical" href="https://santafegoatguys.com/privacy" />
         <meta name="robots" content="noindex" />
       </Helmet>
 
-      <Navbar />
-
       {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-24 pb-2">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-2">
         <nav className="text-sm text-warm-gray">
           <Link to="/" className="hover:text-forest transition-colors">Home</Link>
           <span className="mx-2">/</span>
@@ -38,7 +35,7 @@ export default function PrivacyPage() {
           <h1 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal leading-tight mb-4">
             Privacy Policy
           </h1>
-          <p className="text-sm text-warm-gray">Last updated: April 9, 2026</p>
+          <p className="text-sm text-warm-gray">Last updated: December 23, 2026</p>
         </div>
       </section>
 
@@ -49,14 +46,14 @@ export default function PrivacyPage() {
           <div className="bg-sand rounded-xl p-6">
             <h2 className="font-serif text-xl font-bold text-charcoal mb-3">Who We Are</h2>
             <p className="text-sm text-warm-gray leading-relaxed">
-              Santa Fe Goat Guys is a goat grazing and vegetation management company based in Santa Fe, NM. This Privacy Policy explains how we collect, use, and protect the personal information you share with us through this website.
+              Santa Fe Goat Guys, LLC is based in Santa Fe, NM. We ran a goat grazing business until we sold our herd. This Privacy Policy explains how we collect, use, and protect the personal information you share with us through this website.
             </p>
           </div>
 
           <div className="bg-sand rounded-xl p-6">
             <h2 className="font-serif text-xl font-bold text-charcoal mb-3">Information We Collect</h2>
             <p className="text-sm text-warm-gray leading-relaxed mb-3">
-              When you submit our contact or quote request form, we collect the following information:
+              This website no longer has a contact or quote request form. When it did, we collected the following information from people who used it:
             </p>
             <ul className="text-sm text-warm-gray leading-relaxed space-y-1 list-disc list-inside">
               <li>Your name</li>
@@ -113,7 +110,7 @@ export default function PrivacyPage() {
         </div>
       </section>
 
-      <Footer />
+      <ClosingFooter />
     </div>
   )
 }

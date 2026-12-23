@@ -1,8 +1,7 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import Navbar from '../components/Navbar'
-import Footer from '../components/Footer'
+import ClosingFooter from '../components/ClosingFooter'
 
 export default function TermsPage() {
   useEffect(() => {
@@ -18,10 +17,8 @@ export default function TermsPage() {
         <meta name="robots" content="noindex" />
       </Helmet>
 
-      <Navbar />
-
       {/* Breadcrumb */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-24 pb-2">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-2">
         <nav className="text-sm text-warm-gray">
           <Link to="/" className="hover:text-forest transition-colors">Home</Link>
           <span className="mx-2">/</span>
@@ -38,13 +35,17 @@ export default function TermsPage() {
           <h1 className="font-serif text-3xl sm:text-4xl font-bold text-charcoal leading-tight mb-4">
             Terms of Service
           </h1>
-          <p className="text-sm text-warm-gray">Last updated: April 9, 2026</p>
+          <p className="text-sm text-warm-gray">Last updated: December 23, 2026</p>
         </div>
       </section>
 
       {/* Content */}
       <section className="py-8 pb-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 space-y-10">
+
+          <p className="text-charcoal leading-relaxed">
+            We have sold our herd and no longer take grazing jobs. We keep these terms here for past clients.
+          </p>
 
           <div className="bg-sand rounded-xl p-6">
             <h2 className="font-serif text-xl font-bold text-charcoal mb-3">Service Area</h2>
@@ -109,7 +110,7 @@ export default function TermsPage() {
         </div>
       </section>
 
-      <Footer />
+      <ClosingFooter />
     </div>
   )
 }
