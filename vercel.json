@@ -1,7 +1,18 @@
 {
+  "redirects": [
+    { "source": "/wildfire-readiness", "destination": "https://fireready.ai/", "permanent": true },
+    { "source": "/wildfire-grants", "destination": "https://fireready.ai/nm", "permanent": true },
+    { "source": "/services/:path*", "destination": "/", "permanent": true },
+    { "source": "/pseo/:path*", "destination": "/", "permanent": true },
+    { "source": "/blog/:path*", "destination": "/", "permanent": true },
+    { "source": "/pricing", "destination": "/", "permanent": true },
+    { "source": "/faq", "destination": "/", "permanent": true },
+    { "source": "/share", "destination": "/", "permanent": true },
+    { "source": "/api/:path*", "destination": "/", "permanent": true },
+    { "source": "/sfgg_rate_card_2026.pdf", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
-    { "source": "/share", "destination": "/api/share" },
     { "source": "/field-guide", "destination": "/field-guide.html" },
-    { "source": "/((?!api/.*|share).*)", "destination": "/index.html" }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
